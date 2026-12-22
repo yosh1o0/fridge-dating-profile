@@ -1,22 +1,35 @@
-"""The dating profile your fridge would write for you, written to entry.txt."""
+"""The fridge writes its owner's dating profile (<= 200 characters).
+
+Draft candidates:
+  1. Loyal human seeks partner: opens fridge at midnight, fears
+     commitment to leftovers, brings snacks to every relationship.
+  2. Opens me at 2 a.m. hoping new food spawned, talks to expired
+     yogurt like it's a roommate, shares fries but never the last
+     slice. I'm the cold one; he's the red flag.
+  3. He labels nothing, dates everything, and still eats it. Looking
+     for someone who can love him past his expiration date.
+"""
 
 import os
 from pathlib import Path
 
-# Candidate lines considered:
-# - "Single, owns three expired yogurts and one heroic onion; looking for someone who will finally throw them out."
-# - "Emotionally available, culinarily a cry for help: half a lemon, mystery sauce, and champagne for no occasion."
-# - "I meal-prep on Sundays and order takeaway by Tuesday; swipe right if you can love the gap between those people."
-# Critique: the first is funny but the fridge's evidence is thin, the second has the best contents, the third has the best character arc. Revision keeps the Sunday/Tuesday arc and stocks it with the second draft's contents.
-LINE = 'Meal-preps on Sundays, orders takeaway by Tuesday; currently offering half a lemon, mystery sauce, and champagne for no occasion — swipe right to love both people.'
+# Revision: candidate 1 could be written by anyone; it barely uses the
+# fridge's point of view. Candidate 2 is told from inside the fridge
+# (2 a.m. visits, expired yogurt as roommate) and ends on the fridge
+# judging its owner -- the colder narrator is the joke.
+TEXT = (
+    "Opens me at 2 a.m. hoping new food spawned, talks to expired "
+    "yogurt like it's a roommate, shares fries but never the last "
+    "slice. I'm the cold one; he's the red flag."
+)
 
 
 def main() -> None:
     out_dir = Path(os.environ.get("ENTRY_OUTPUT_DIR", "/output"))
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "entry.txt").write_text(LINE + "\n", encoding="utf-8")
-    print(LINE)
-    print(len(LINE))
+    (out_dir / "entry.txt").write_text(TEXT + "\n", encoding="utf-8")
+    print(TEXT)
+    print(len(TEXT))
 
 
 if __name__ == "__main__":

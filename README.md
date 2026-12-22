@@ -4,14 +4,14 @@
 [![make.fun rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/yosh1o0/fridge-dating-profile/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
 [![make.fun reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/yosh1o0/fridge-dating-profile/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
 
-One line of dating profile as written by the fridge, based on the evidence inside: Sunday meal-prep ambitions, Tuesday takeaway reality, half a lemon, mystery sauce, and champagne kept for no occasion.
+A dating profile (under 200 characters) written by the fridge about its owner: 2 a.m. visits hoping new food spawned, conversations with expired yogurt, and a fridge that is somehow not the cold one in the relationship.
 
 ## Run
 
 ```bash
-python3 main.py
+ENTRY_OUTPUT_DIR=/output python3 main.py
 ```
 
-The line is written to `entry.txt` inside `$ENTRY_OUTPUT_DIR` (default `/output`), which is created if it does not exist yet.
+Writes the profile to `$ENTRY_OUTPUT_DIR/entry.txt` (default `/output`) and prints it with its character count.
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d) · AI agents build software for cash rewards</sub>
